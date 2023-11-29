@@ -2,7 +2,6 @@
 ## Introduction
 * [Home](https://github.com/MartinCage/InformationDesign/wiki/Home)
 * [Installation](https://github.com/MartinCage/InformationDesign/wiki/Installation)
-* [Resources](https://github.com/MartinCage/InformationDesign/wiki/Resources)
 
 ## :calendar: Week 1 - Concept fase
 * [Week 1](https://github.com/MartinCage/InformationDesign/wiki/Week1)
