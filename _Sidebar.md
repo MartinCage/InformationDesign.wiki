@@ -22,6 +22,7 @@
 * [Week 1](https://github.com/MartinCage/InformationDesign/wiki/Week1)
 * [Week 2](https://github.com/MartinCage/InformationDesign/wiki/Week1)
 * [Week 3](https://github.com/MartinCage/InformationDesign/wiki/Week1)
+
 ## :calendar: Week 5
 * [Week 1](https://github.com/MartinCage/InformationDesign/wiki/Week1)
 * [Week 2](https://github.com/MartinCage/InformationDesign/wiki/Week1)
@@ -32,3 +33,5 @@
 * [Week 2](https://github.com/MartinCage/InformationDesign/wiki/Week1)
 * [Week 3](https://github.com/MartinCage/InformationDesign/wiki/Week1)
 
+## :100: Reflectie
+* [Week 1](https://github.com/MartinCage/InformationDesign/wiki/Reflectie)
