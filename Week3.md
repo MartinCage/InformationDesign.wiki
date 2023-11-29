@@ -1,10 +1,10 @@
 # Week 2
-## Maandag 13-11-2023 - Introductie boilerplate
+## Maandag 06-11-2023 - Introductie boilerplate
 
-## Dinsdag 14-11-2023 - Huiswerk opdrachten
+## Dinsdag 07-11-2023 - Huiswerk opdrachten
 
-## Woensdag 15-11-2023 - Javascript bordspel
+## Woensdag 08-11-2023 - Javascript bordspel
 
-## Donderdag 16-11-2023 - Huiswerk opdrachten
+## Donderdag 09-11-2023 - Huiswerk opdrachten
 
-## Vrijdag 17-11-2023 - Onderwerp bedenken
+## Vrijdag 10-11-2023 - Onderwerp bedenken
