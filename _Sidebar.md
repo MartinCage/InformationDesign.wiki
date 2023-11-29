@@ -1,7 +1,7 @@
 ## Table of contents
-* [Home](https://github.com/cmda-bt/pt-course-21-22/wiki/hnstallation)
+* [Home](https://github.com/MartinCage/InformationDesign/wiki/Home)
 * [Installation](https://github.com/MartinCage/InformationDesign/wiki/Installation)
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
+* [Resources](https://github.com/MartinCage/InformationDesign/wiki/Resources)
 
 ## Configuration
 * [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
