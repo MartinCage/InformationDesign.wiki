@@ -5,14 +5,14 @@ Vandaag is de eerste dag van het nieuwe blok van de minor Information Design: Bl
 
 Tijdens deze les werd er uitgelegd wat tijdens dit blok konden verwachten en welke vaardigheden er nodig zijn om dit blok succesvol af te ronden. Aan het begin van de les hebben we enquete ingevuld. Veel van deze vragen werden op verschillende wijze gesteld, wat ervoor zorgde dat er een dataset ontstond met waardes die op verschillende wijze werden weergegeven (data, etc..). Hierna werd toegelicht dat wij straks ook onze dataset kunnen opschonen d.m.v. onze geschreven code.
 
-## Dinsdag 17-11-2023 - Huiswerk opdrachten
+## Dinsdag 17-10-2023 - Huiswerk opdrachten
 
-## Woensdag 18-11-2023 - Javascript bordspel
+## Woensdag 18-10-2023 - Javascript bordspel
 Vandaag zijn we de les begonnen met een bordspel genaamd 'Monkey Island'. Dit spel liet de werking tussen functies in Javascript zien. De klas werd in groepjes onderverdeeld en ieder kreeg een eigen rol toegewezen. Zo was er iemand een spelleider, dobbelsteen en waren er 4 pionnen. Elke rol had een specifieke functie in de code. De spelleider gaf commando's en riep de functies hardop aan. Erg leerzaam, want hierdoor zie je de interactie tussen functies er goed in.
 
-## Donderdag 19-11-2023 - Huiswerk opdrachten
+## Donderdag 19-10-2023 - Huiswerk opdrachten
 
-## Vrijdag 20-11-2023 - SVG's
+## Vrijdag 20-10-2023 - SVG's
 Vandaag kregen we introductie tot het maken van een eigen SVG. Nooit aan gedacht dat dit natuurlijk ook puur met code gedaan kan worden en geen ondersteunende factor van tools zoals Photoshop of Illustrator nodig heeft. In deze les heb ik geleerd wat een SVG is in de code en hoe de structuur hierachter werkt.
 
 Eindresultaat SVG opdracht:
