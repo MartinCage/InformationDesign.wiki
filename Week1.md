@@ -5,7 +5,6 @@ Vandaag is de eerste dag van het nieuwe blok van de minor Information Design: Bl
 
 Tijdens deze les werd er uitgelegd wat tijdens dit blok konden verwachten en welke vaardigheden er nodig zijn om dit blok succesvol af te ronden. Aan het begin van de les hebben we enquete ingevuld. Veel van deze vragen werden op verschillende wijze gesteld, wat ervoor zorgde dat er een dataset ontstond met waardes die op verschillende wijze werden weergegeven (data, etc..). Hierna werd toegelicht dat wij straks ook onze dataset kunnen opschonen d.m.v. onze geschreven code.
 
-
 ## Woensdag 18-11-2023
 Vandaag zijn we de les begonnen met een bordspel genaamd 'Monkey Island'. Dit spel liet de werking tussen functies in Javascript zien. De klas werd in groepjes onderverdeeld en ieder kreeg een eigen rol toegewezen. Zo was er iemand een spelleider, dobbelsteen en waren er 4 pionnen. Elke rol had een specifieke functie in de code. De spelleider gaf commando's en riep de functies hardop aan. Erg leerzaam, want hierdoor zie je de interactie tussen functies er goed in.
 
