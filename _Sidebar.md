@@ -34,4 +34,4 @@
 * [Week 3](https://github.com/MartinCage/InformationDesign/wiki/Week1)
 
 ## :100: Reflectie
-* [Week 1](https://github.com/MartinCage/InformationDesign/wiki/Reflectie)
+* [Reflectie](https://github.com/MartinCage/InformationDesign/wiki/Reflectie)
