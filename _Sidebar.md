@@ -10,3 +10,4 @@
 * [Week 4](https://github.com/MartinCage/InformationDesign/wiki/Week1)
 * [Week 5](https://github.com/MartinCage/InformationDesign/wiki/Week1)
 * [Week 6](https://github.com/MartinCage/InformationDesign/wiki/Week1)
+* [Week 1](https://github.com/MartinCage/InformationDesign/wiki/Reflection)
