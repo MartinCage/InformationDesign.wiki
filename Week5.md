@@ -1,0 +1,35 @@
+# Week 5
+## Maandag 23-10-2023 - Workshop Asynchroon (Async) programmeren
+Deze les ging 
+
+### Voortgang project
+Ook ben ik begonnen met het maken van mijn webapplicatie. Ik heb mijn allereerste api-call ooit gemaakt. Hiernaast heb ik iets nieuws toegepast, namelijk het gebruik van props. Dit ziet er als volgt uit:
+
+```
+<section>
+    {#each data as item}
+        <Bar {item} /> 
+    {/each}
+</section>
+```
+
+```
+    export let item;
+    onMount(() => {
+         const amountCalories = item.calories;
+    });
+```
+
+Vervolgends heb ik voor ieder product in mijn dataset een kaartje gegenereerd, dit ziet er zo uit:
+
+## Woensdag 25-11-2023 - Gastcollege Rijkswaterstaat
+Deze les was een gastcollege van Rijkswaterstaat. Er kwamen 3 mensen die samenwerken in een team bij ons langs om te vertellen over wat zij doen. De mensen van rijkswatersstaat ontwerpen en maken data visualisaties. Het leuke hieraan is dat ze dit vaak ook met D3 maken. Ze lieten zien hoe een opdracht tot stand komt, het proces naar het eindresultaat en tegen welke problemen ze aanlopen. Als voorbeeld dat ze in hun presentatie gebruikte was een animatievideo over stormvloed.
+
+## Vrijdag 27-11-2023 - Storytelling
+Wat is storytelling?
+- Een manier om met mensen te verbinden
+- Mensen onthouden verhalen
+- Het is ambigu
+
+### Voortgang project
+Volgende week wil ik de kaartjes klikbaar maken en een grafiek tonen met data. Deze week heb ik wat meer stappen gemaakt in het ontwikkelen van CSS. het resultaat ziet er als volgt uit: 
