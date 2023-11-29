@@ -23,3 +23,10 @@ Deze les heb ik besteed aan het vinden van een geschikte dataset voor mijn appli
 Mijn gedachtes gingen uit naar een onderwerp die ik zelf leuk zou vinden, namelijk een commercieel bedrijf. Al snel kwam ik de naam Starbucks tegen en vond deze erg interessant. Ik ben vervolgens gaan zoeken naar een publieke Starbucks API, maar helaas bestaat deze niet dus moest ik werken met de [dataSet](https://www.kaggle.com/datasets/starbucks/starbucks-menu) die ik vond op Kaggle. Helaas was de dataset niet heel groot dus besloot ik voor de zekerheid om verder te zoeken naar een volgende dataset. Ik kwam de [dataset over Coronacijfers](https://www.kaggle.com/datasets/sudalairajkumar/novel-corona-virus-2019-dataset) tegen en heb deze bestudeerd om eventueel te kunnen gebruiken. Achteraf vond ik deze toch minder interessant en besloot ik om de dataset van Starbucks te gebruiken.
 
 Deze dataset bestaat uit ingrediënten die in starbucks drankjes zitten. Mijn idee is om alle drankjes als kaartjes weer te geven en de ingrediënten in icoontjes te tonen i.p.v. harde cijfers. Vervolgens kan met op een kaartje drukken en wordt er meer info over het drankje weergegeven.
+
+Hieronder snelle schetsen van mijn idee:
+
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/be440b35-a998-4105-95f1-921adbb5b763)
+
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/6f3a101a-8d5c-4607-b441-6718770beaf4)
+
