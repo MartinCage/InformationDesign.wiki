@@ -1,4 +1,4 @@
-# Week 2
+# Week 3
 ## Maandag 06-11-2023 - Introductie boilerplate
 
 ## Dinsdag 07-11-2023 - Huiswerk opdrachten
