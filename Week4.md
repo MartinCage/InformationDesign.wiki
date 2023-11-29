@@ -5,9 +5,29 @@ Deze les kwam Danny langs om een les te geven over async programmeren. Ik heb ge
 - Promises: Het Promise-object vertegenwoordigt het resultaat (of mislukking) van een asynchrone operatie en de resulterende waarde ervan.
 - Async/Await: Code dat wordt uitgevoerd als andere code klaar is met laden.
 
-## Dinsdag 24-11-2023 - Huiswerk opdrachten
+### Voortgang project
+Ook ben ik begonnen met het maken van mijn webapplicatie. Ik heb mijn allereerste api-call ooit gemaakt. Hiernaast heb ik iets nieuws toegepast, namelijk het gebruik van props. Dit ziet er als volgt uit:
+
+```
+<section>
+    {#each data as item}
+        <Bar {item} /> 
+    {/each}
+</section>
+```
+
+```
+    export let item;
+    onMount(() => {
+         const amountCalories = item.calories;
+    });
+```
+
+Vervolgends heb ik voor ieder product in mijn dataset een kaartje gegenereerd, dit ziet er zo uit:
+
+
 ## Woensdag 25-11-2023 - Javascript bordspel
-Deze les ben ik een stukje wijzer geworden over te terminology die gebruikt wordt in de softwarewereld. Hieronder is een klein lijstje te zien met begrippen die veel worden gebruikt:
+Deze les was een gastcollege van Rijkswaterstaat. De mensen van rijkswatersstaat
 
 Tools: Hebben niet altijd meteen een zichtbaar resultaat, maar worden vaak gebruikt om de workflow te verbeteren.
 Frameworks: Dit is de blauwdruk van je webapplicatie. Het bepaald de manier hoe je te werkt gaat om je applicatie te realiseren.
