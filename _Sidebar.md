@@ -1,4 +1,4 @@
-## Concept
+## Table of contents
 * [Ideas & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
 * [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
 * [Job Stories](https://github.com/cmda-bt/pt-course-21-22/wiki/story)
