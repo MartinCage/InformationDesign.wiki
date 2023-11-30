@@ -1,6 +1,60 @@
 # Week 3
 ## Maandag 06-11-2023 - Introductie D3
-Ik heb vandaag de oefeningen gevolgd die bij dinsdag stonden aangegeven om met D3 te oefenen. Vandaag heb ik mijn eerste grafiekje gemaakt.
+Ik heb vandaag de oefeningen gevolgd die bij dinsdag stonden aangegeven om met D3 te oefenen. Vandaag heb ik mijn eerste grafiekje gemaakt en heb ik de basis van D3 geleerd. 
+
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/abf265a6-3c50-48b8-b9ce-b905bb1f3138)
+
+```
+<style>
+  .bar:hover {
+    fill: brown;
+  }
+
+  svg {
+    margin: auto;
+  }
+</style>
+<body>
+  <script>
+    const dataset = [12, 31, 22, 17, 25, 18, 29, 14, 9];
+
+    const w = 500;
+    const h = 120;
+    const padding = 60;
+
+    const svg = d3.select("body")
+      .append("svg")
+      .attr("width", w)
+      .attr("height", h);
+
+
+    svg.selectAll("rect")
+       .data(dataset)
+       .enter()
+       .append("rect")
+       .attr("x", (d, i) => i * 30)
+       .attr("y", (d, i) => h - d * 3)
+       .attr("width", 25)
+       .attr("height", (d, i) => d * 3)
+       .attr("fill", "navy")
+       .attr("class", "bar")
+       .append('title')
+       .text(d => d)
+
+    svg.selectAll("text")
+       .data(dataset)
+       .enter()
+       .append("text")
+       .text((d) => d)
+       .attr("x", (d, i) => i * 30 + 4)
+       .attr("y", (d, i) => h - (d * 3 - 15))
+        .attr("font-size", "11px")
+        .attr("font-family", "Verdana")
+        .attr("font-weight", "bold")
+        .attr("fill", "white");
+  </script>
+</body>
+```
 
 
 ## Woensdag 08-11-2023 - Scales D3
