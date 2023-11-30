@@ -1,6 +1,7 @@
 # Week 3
 ## Maandag 06-11-2023 - Introductie D3
-Hier komt het voorbeeld uit de les (eerste d3 grafiekje)
+Ik heb vandaag de oefeningen gevolgd die bij dinsdag stonden aangegeven om met D3 te oefenen. Vandaag heb ik mijn eerste grafiekje gemaakt.
+
 
 ## Woensdag 08-11-2023 - Scales D3
 Het maken van Scales
