@@ -31,10 +31,10 @@ store.subscribe(){}
 Nu ik data kan meesturen kan ik een pokemondetail pagina maken waarin ik data laat zien die bij de desbetreffende pokemon hoort. Dit doe ik door de data in de url te vergelijken met de data die ik meegestuurd krijg vanuit mijn store.
 
 ```
-        var url = window.location.href;
-        const searchParams = new URLSearchParams(new URL(url).search);
+var url = window.location.href;
+const searchParams = new URLSearchParams(new URL(url).search);
 
-        await getSpecificPokemon(searchParams.get('name'));
+await getSpecificPokemon(searchParams.get('name'));
 ```
 
 ## Vrijdag 24-11-2023 - Deployment & Gastcollege Daniël Staal
