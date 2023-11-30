@@ -1,6 +1,6 @@
 # Week 3
 ## Maandag 06-11-2023 - Introductie D3
-Ik heb vandaag de oefeningen gevolgd die bij dinsdag stonden aangegeven om met D3 te oefenen. Vandaag heb ik mijn eerste grafiekje gemaakt en heb ik de basis van D3 geleerd. 
+Ik heb vandaag de oefeningen gevolgd die bij dinsdag stonden aangegeven om met D3 te oefenen. Vandaag heb ik mijn eerste grafiekje gemaakt en heb ik de basis van D3 geleerd. Dit wil ik later gaan toevoegen aan mijn eigen grafiek
 
 ![image](https://github.com/MartinCage/InformationDesign/assets/118127943/abf265a6-3c50-48b8-b9ce-b905bb1f3138)
 
@@ -58,7 +58,60 @@ Ik heb vandaag de oefeningen gevolgd die bij dinsdag stonden aangegeven om met D
 
 
 ## Woensdag 08-11-2023 - Scales D3
-Het maken van Scales
+Vandaag heb ik geoefend met het maken van Scales. Ik heb hiervoor oefeningen gedaan die stonden aangegeven voor de dinsdag. Het resultaat is hieronder te zien: 
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/79d1620d-e1d0-46ca-867d-507e226f2b02)
+
+```
+    const dataset = [[34,78],[109,280],[310,120],[79,411],[420,220],[233,145],[333,96],[222,333],[78,320],[21,123]];
+    const w = 500;
+    const h = 500;
+    const padding = 60;
+
+    const xScale = d3.scaleLinear()
+         .domain([0, d3.max(dataset, (d) => d[0])])
+         .range([padding, w - padding]);
+
+    const yScale = d3.scaleLinear()
+         .domain([0, d3.max(dataset, (d) => d[1])])
+         .range([h - padding, padding]);
+         
+    const svg = d3.select("body")
+         .append("svg")
+         .attr("width", w)
+         .attr("height", h);
+
+    svg.selectAll("circle")
+       .data(dataset)
+       .enter()
+       .append("circle")
+       .attr("cx", (d) => xScale(d[0]))
+       .attr("cy",(d) => yScale(d[1]))
+       .attr("r", (d) => 5)
+       .attr("fill", "blue");
+
+    svg.selectAll("text")
+       .data(dataset)
+       .enter()
+       .append("text")
+       .text((d) =>  (d[0] + "," + d[1]))
+       .attr("x", (d) => xScale(d[0] + 10))
+       .attr("y", (d) => yScale(d[1]))
+       .attr("font-weight", "bold")
+       .attr("font-family", "Verdana")
+       .attr("font-size", "12");
+
+    const xAxis = d3.axisBottom(xScale);
+    
+    const yAxis = d3.axisLeft(yScale);
+    
+    svg.append("g")
+       .attr("transform", "translate(0," + (h - padding) + ")")
+       .call(xAxis);
+
+    svg.append("g")
+       .attr("transform", "translate(" + padding + ",0)")
+       .call(yAxis)
+```
 
 ## Vrijdag 10-11-2023 - Interactieve D3
 Deze les was een gastcollege van Robert Spier. Hij heeft ons een aantal voorbeelden laten zien wat je kunt doen om je grafiek interactiever te maken. Het eerste onderwerp dat hij heeft behandeld zijn de parameters bij functies in D3.
