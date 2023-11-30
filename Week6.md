@@ -6,6 +6,8 @@ Tijdens deze les hebben we het onderwerp refactoring behandeld. Refactoring houd
 - Onderhoud: Houd je aan codeconventies als deze op voorhand zijn aangegeven. Legt een goede basis en zorgt ervoor dat code makkelijker te onderhouden is.
 - Code vereenvoudigen: Voorkom onnodige code of dubbele code. Zorg dat lange functies onderverdeeld kunnen worden.
 
+### Wat heb ik ge-refactored?
+
 ### Voortgang project
 In deze week heb ik gekeken hoe ik op enigzins nuttige wijze data kon weergeven bij de pokemondetail pagina. Ik heb heel veel problemen gehad met het maken van een grafiek om mijn data in te tonen. Het ene moment had ik netjes mijn staafjes, maar kwamen mijn labels er niet bij. Het andere moment kon ik de grafiek niet stylen. Uiteindelijk heb ik een bron gevonden die mijn data enigzins kon laten weergeven zoals ik het voor ogen had. Hiernaast heb ik data met iconen weergegeven met bijbehorende legenda om wat meer duidelijkheid aan de data te geven.
 
