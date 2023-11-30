@@ -23,7 +23,9 @@ Ook ben ik begonnen met het maken van mijn webapplicatie. Ik heb mijn allereerst
     });
 ```
 
-Vervolgens heb ik voor ieder product in mijn dataset een kaartje gegenereerd, dit ziet er zo uit:
+Vervolgens heb ik voor ieder product in mijn dataset een kaartje gegenereerd. De waardes voor caloriën heb ik omgezet naar een suikerklontje. Dit wil ik straks doorvoeren voor vet en proteïne. Dit ziet er zo uit:
+
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/e39e557c-2ceb-43ba-8536-3c7f68e54ef4)
 
 ## Woensdag 15-11-2023 - Gastcollege Rijkswaterstaat
 Deze les was een gastcollege van Rijkswaterstaat. Er kwamen 3 mensen die samenwerken in een team bij ons langs om te vertellen over wat zij doen. De mensen van rijkswatersstaat ontwerpen en maken data visualisaties. Het leuke hieraan is dat ze dit vaak ook met D3 maken. Ze lieten zien hoe een opdracht tot stand komt, het proces naar het eindresultaat en tegen welke problemen ze aanlopen. Als voorbeeld dat ze in hun presentatie gebruikte was een animatievideo over stormvloed.
@@ -39,3 +41,5 @@ Wat is storytelling?
 
 ### Voortgang project
 Volgende week wil ik de kaartjes klikbaar maken en een grafiek tonen met data. Deze week heb ik wat meer stappen gemaakt in het ontwikkelen van CSS. het resultaat ziet er als volgt uit: 
+
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/93d92450-f8ac-466a-9c51-5a8897af1e45)
