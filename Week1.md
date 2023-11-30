@@ -16,3 +16,4 @@ Vandaag zijn we de les begonnen met een bordspel genaamd 'Monkey Island'. Dit sp
 Vandaag kregen we introductie tot het maken van een eigen SVG. Nooit aan gedacht dat dit natuurlijk ook puur met code gedaan kan worden en geen ondersteunende factor van tools zoals Photoshop of Illustrator nodig heeft. In deze les heb ik geleerd wat een SVG is in de code en hoe de structuur hierachter werkt.
 
 Eindresultaat SVG opdracht:
+https://codepen.io/Martijn-Kooijman/pen/eYxLXvm
