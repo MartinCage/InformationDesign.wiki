@@ -84,7 +84,48 @@ generateTable()
 ```
 Opdracht 2:
 ```
-Opdracht 2 komt hier
+function changeArrayData(data){
+	return data.map(obj => ({
+		id: parseInt(obj.id),
+		name: obj.name.charAt(0).toUpperCase() + obj.name.slice(1).toLowerCase(),
+		kaas: String(obj.kaas),
+		lat_coords: parseFloat(obj.coords.lat),
+		long_coords: `Long: ${obj.coords.long}`
+	}));
+}
+
+const newData = changeArrayData(data);
+console.log(newData);
+
+function generateTable() {
+
+	var table = document.querySelector('table');
+	var thead = document.querySelector('thead tr');
+	var tbody = document.querySelector('tbody');
+
+	let columns = Object.keys(newData[0]);
+	console.log(columns);
+
+	columns.forEach(key => {
+		let newHeading = document.createElement('th');
+		newHeading.textContent = key;
+		thead.appendChild(newHeading);
+	});
+	
+	newData.forEach(obj => {
+		tr = document.createElement('tr');
+		tbody.appendChild(tr);
+
+		for(key in obj) {
+			td = document.createElement('td');
+			td.textContent = obj[key];
+			tr.appendChild(td);
+		}
+		
+	});
+}
+
+generateTable()
 
 ```
 
