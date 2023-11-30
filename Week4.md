@@ -28,6 +28,9 @@ Vervolgends heb ik voor ieder product in mijn dataset een kaartje gegenereerd, d
 ## Woensdag 15-11-2023 - Gastcollege Rijkswaterstaat
 Deze les was een gastcollege van Rijkswaterstaat. Er kwamen 3 mensen die samenwerken in een team bij ons langs om te vertellen over wat zij doen. De mensen van rijkswatersstaat ontwerpen en maken data visualisaties. Het leuke hieraan is dat ze dit vaak ook met D3 maken. Ze lieten zien hoe een opdracht tot stand komt, het proces naar het eindresultaat en tegen welke problemen ze aanlopen. Als voorbeeld dat ze in hun presentatie gebruikte was een animatievideo over stormvloed.
 
+Deze animatievideo was te zien: 
+https://www.youtube.com/watch?v=8qKfTTC-920
+
 ## Vrijdag 17-11-2023 - Storytelling
 Wat is storytelling?
 - Een manier om met mensen te verbinden
