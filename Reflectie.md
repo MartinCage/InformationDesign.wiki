@@ -1,6 +1,6 @@
 Nu ik na 6 weken terugkijk op het proces is mij duidelijk op welke dingen ik trots ben en wat ik anders zou doen. Dit ga ik hieronder verder toelichten.
 
-## Waar ben ik trots op
+## Waar ben ik trots op?
 Ik ben trots op mijzelf wat ik in een paar weken heb kunnen neerzetten. Ik had beschikte alleen over de kennis van Javascript die ik tijdens inleiding programmeren heb opgedaan. Hiernaast kwam ik in een ongelukkige situatie terecht waarin ik ervoor koos om van onderwerp te veranderen. Ik ben mijn tijd maximaal besteed en ben tot diep in de nachten doorgegaan om mij deze kennis aan te leren. Het zal zeker niet perfect zijn, maar ik ben trots op mezelf met wat ik heb neergezet.
 
 ## Wat ging er niet goed?
