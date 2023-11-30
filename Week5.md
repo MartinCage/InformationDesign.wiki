@@ -13,7 +13,7 @@ Vandaag heb voor elke pokemon de data opgehaald en deze in een kaartje weergegev
 ## Woensdag 22-11-2023 - Werkcollege
 Deze les heb ik vooral gebruik om te werken aan mijn applicatie. Vandaag heb mij verdiept in het maken van Svelte Stores. Op deze manier kan ik data doorsturen naar andere bestanden. Dit had ik ik nodig omdat ik meerdere API calls ga maken en deze in een apart bestand wil zetten. Hierdoor behoud ik de structuur in mijn applicatie door API calls bij elkaar te houden.
 
-Een store maken in vrij gemakkelijk. Het volgende komt hierbij kijken:
+Een store maken is vrij gemakkelijk. Het volgende komt hierbij kijken:
 
 #### Stap 1: Maak een bestand genaamd store.js
 
@@ -74,3 +74,7 @@ inputField.addEventListener('input', () => {
     }
 });
 ```
+
+Resultaat:
+
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/e597f8ee-b0a0-415f-936a-3402052d44f8)
