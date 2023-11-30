@@ -7,6 +7,44 @@ Tijdens deze les werd er uitgelegd wat tijdens dit blok konden verwachten en wel
 
 ## Dinsdag 17-10-2023 - Huiswerk opdrachten
 
+Opdracht 1:
+
+```
+function convertArrayStringsToNumbers() {
+	/* Your code here should convert the data array to an array containing only numbers and no strings and log the code to the console. */
+	arrayNumbers = data.map(function(str) {
+		return parseInt(str, 10);
+	});
+
+	console.log(arrayNumbers);
+}
+
+convertArrayStringsToNumbers();
+```
+Opdracht 2:
+```
+function convertArrayStringsToCapitalized() {
+	newData = data.map(item => item.charAt(0).toUpperCase() + item.substr(1).toLowerCase());
+	console.log(newData);
+}
+ 
+convertArrayStringsToCapitalized();
+```
+Opdracht 3: 
+```
+function transformArrOfObj() {
+	  
+	const newData = data.map(({ work, ...rest }) => ({
+		...rest,
+		residence: rest.residence.charAt(0).toUpperCase() + rest.residence.slice(1)
+	  }));
+
+console.log(newData);
+}
+
+transformArrOfObj();
+```
+
 ## Woensdag 18-10-2023 - Javascript bordspel
 Vandaag zijn we de les begonnen met een bordspel genaamd 'Monkey Island'. Dit spel liet de werking tussen functies in Javascript zien. De klas werd in groepjes onderverdeeld en ieder kreeg een eigen rol toegewezen. Zo was er iemand een spelleider, dobbelsteen en waren er 4 pionnen. Elke rol had een specifieke functie in de code. De spelleider gaf commando's en riep de functies hardop aan. Erg leerzaam, want hierdoor zie je de interactie tussen functies er goed in.
 
