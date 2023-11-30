@@ -7,5 +7,10 @@ Tijdens deze les hebben we het onderwerp refactoring behandeld. Refactoring houd
 - Code vereenvoudigen: Voorkom onnodige code of dubbele code. Zorg dat lange functies onderverdeeld kunnen worden.
 
 ### Voortgang project
+In deze week heb ik gekeken hoe ik op enigzins nuttige wijze data kon weergeven bij de pokemondetail pagina. Ik heb heel veel problemen gehad met het maken van een grafiek om mijn data in te tonen. Het ene moment had ik netjes mijn staafjes, maar kwamen mijn labels er niet bij. Het andere moment kon ik de grafiek niet stylen. Uiteindelijk heb ik een bron gevonden die mijn data enigzins kon laten weergeven zoalsik het voor ogen had. Hiernaast heb ik data met iconen weergegeven met bijbehorende legenda om wat meer duidelijkheid aan de data te geven.
+
+Eindresultaat:
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/4c28770d-8a50-45b0-99c2-ce584fe8b1cf)
+
 
 
