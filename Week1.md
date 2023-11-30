@@ -50,6 +50,44 @@ Vandaag zijn we de les begonnen met een bordspel genaamd 'Monkey Island'. Dit sp
 
 ## Donderdag 19-10-2023 - Huiswerk opdrachten
 
+Opdracht 1:
+```
+function generateTable() {
+
+	var table = document.querySelector('table');
+	var thead = document.querySelector('thead tr');
+	var tbody = document.querySelector('tbody');
+
+	let columns = Object.keys(data[0]);
+
+	columns.forEach(key => {
+		let newHeading = document.createElement('th');
+		newHeading.textContent = key;
+		thead.appendChild(newHeading);
+	});
+	
+	data.forEach(obj => {
+		tr = document.createElement('tr');
+		tbody.appendChild(tr);
+
+
+
+		for(key in obj) {
+			td = document.createElement('td');
+			td.textContent = obj[key];
+			tr.appendChild(td);
+		}
+	});
+}
+
+generateTable()
+```
+Opdracht 2:
+```
+Opdracht 2 komt hier
+
+```
+
 ## Vrijdag 20-10-2023 - SVG's
 Vandaag kregen we introductie tot het maken van een eigen SVG. Nooit aan gedacht dat dit natuurlijk ook puur met code gedaan kan worden en geen ondersteunende factor van tools zoals Photoshop of Illustrator nodig heeft. In deze les heb ik geleerd wat een SVG is in de code en hoe de structuur hierachter werkt.
 
