@@ -62,6 +62,7 @@ function searchPokemon(input) {
 ```
 
 Haal de waarde uit het inputveld op en stuur deze mee met de searchPokemon functie. Als de waarde gevuld is, laat dan de overeenkomende pokemons zien.
+```
 inputField.addEventListener('input', () => {
     inputQuery = inputField.value;
     pokemonSearchResult = searchPokemon(inputQuery);
