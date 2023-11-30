@@ -40,6 +40,41 @@ Wat is storytelling?
 - Het is ambigu
 
 ### Voortgang project
-Volgende week wil ik de kaartjes klikbaar maken en een grafiek tonen met data. Deze week heb ik wat meer stappen gemaakt in het ontwikkelen van CSS. het resultaat ziet er als volgt uit: 
+Volgende week wil ik de kaartjes klikbaar maken en een grafiek tonen met data. Deze week heb ik wat meer stappen gemaakt in het ontwikkelen van CSS. Ook heb ik voor vet en proteïne een icoontje laten tonen ipv harde waardes uit mijn dataset. Het resultaat ziet er als volgt uit: 
 
 ![image](https://github.com/MartinCage/InformationDesign/assets/118127943/93d92450-f8ac-466a-9c51-5a8897af1e45)
+
+De plaatjes worden gegenereerd met de volgende complexe code:
+
+```
+function printData(attrValue, src, element) {
+	if (attrValue <= 0) {
+		element.innerHTML += ` ${attrValue}`;
+	} else {
+	for (let j = 0; j < attrValue; j++) {
+			let img = document.createElement("img");
+			img.className = "info-detail";
+			img.src = src;
+			element.appendChild(img);
+		}
+	}
+}
+
+// Key is bijv in een array: id, name, calories
+// Value is de waarde hiervan, bijv: 1, 'Ik ben de naam', 105
+
+for (const [key, value] of Object.entries(item)) {
+	let id = item.id;
+	const scales = [];
+		scales['calories'] = 0.02;
+		scales['fat'] = 0.02;
+		scales['protein'] = 1;
+
+	if(key != 'id' && key != 'name') {
+		let attrValue = value * scales[key];
+		let src = `../images/${key}.png`;
+		let el = document.querySelector(`#amount-${key}-${id}`);
+		printData(attrValue, src, el);
+	}
+}
+```
