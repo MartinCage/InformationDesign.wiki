@@ -2,8 +2,6 @@
 ## Maandag 30-10-2023 - Introductie boilerplate
 Vandaag heeft Danny uitleg gegeven over de webarchitectuur en het gebruik van het framework Svelte. De uitleg over webarchitectuur vond ik echt fantastisch. Ik weet nu hoe en waarom we GIT en NodeJS gebruiken. Hiernaast weet ik ook waarvoor Bundlers dienen. Verder heeft hij uitgelegd wat Svelte is en heeft een boilerplate met ons gedeeld. Hiernaast heeft hij nog een korte introductie gegeven hoe ik een project kan opzetten. Na enige tijd en verdieping in de Svelte docs is het mij gelukt om een project op te zetten. Vanaf hier kon ik gaan spelen met Svelte om componenten te maken.
 
-## Dinsdag 31-11-2023 - Huiswerk opdrachten
-
 ## Woensdag 01-11-2023 - Javascript bordspel
 Deze les ben ik een stukje wijzer geworden over te terminology die gebruikt wordt in de softwarewereld. Hieronder is een klein lijstje te zien met begrippen die veel worden gebruikt:
 - Tools: Hebben niet altijd meteen een zichtbaar resultaat, maar worden vaak gebruikt om de workflow te verbeteren.
@@ -14,8 +12,6 @@ Deze les ben ik een stukje wijzer geworden over te terminology die gebruikt word
 Bibliotheken, modules en componenten kunnen helpen bij het opzetten van een gestructureerde code basis 
 
 Hiernaast ben ik ervan bewust dat met API calls vaak werken met JSON. Ik kan voor mijn dataset eventueel een online tool gebruiken om mijn dataset om te zetten naar JSON als dit niet al zo is.
-
-## Donderdag 02-11-2023 - Huiswerk opdrachten
 
 ## Vrijdag 03-10-2023 - Onderwerp bedenken
 Deze les heb ik besteed aan het vinden van een geschikte dataset voor mijn applicatie. Dit koste mij veel tijd omdat ik in eerste instantie geen idee had wat ik eventueel zou willen. Om inspiratie op te doen van bestaande datasets ben ik gaan kijken op [Kaggle](https://www.kaggle.com/datasets). Op deze website zijn veel datasets te vinden.
