@@ -28,6 +28,15 @@ Array.set(dataStore);
 store.subscribe(){}
 ```
 
+Nu ik data kan meesturen kan ik een pokemondetail pagina maken waarin ik data laat zien die bij de desbetreffende pokemon hoort. Dit doe ik door de data in de url te vergelijken met de data die ik meegestuurd krijg vanuit mijn store.
+
+```
+        var url = window.location.href;
+        const searchParams = new URLSearchParams(new URL(url).search);
+
+        await getSpecificPokemon(searchParams.get('name'));
+```
+
 ## Vrijdag 24-11-2023 - Deployment & Gastcollege Daniël Staal
 Deze les ging vooral over het online zetten van de webapplicatie, oftewel: Deployment
 Ik heb een domein gekocht en mijn webapplicatie is nu zichtbaar via [deze](https://martijn-information-design.nl/) link.
