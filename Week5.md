@@ -46,3 +46,30 @@ Ik heb een domein gekocht en mijn webapplicatie is nu zichtbaar via [deze](https
 Hiernaast kwam Daniël Staal een gastcollege geven waarbij hij liet zien wat hij maakt bij het bedrijf Climate Adaptation Services (CAS). Hij legt de nadruk op het overbrengen van een verhaal d.m.v. krachtige datavisualisaties. Elementen die hierin voorkwamen zijn bijv het exporteren van een Google Maps route. D.m.v. scrollen wordt de route op een kaart uitgelezen. Ook liet hij zien hoe je met geluid een ondersteunende factor kan zijn in een datavisualisatie.
 
 ### Voortgang project
+
+Vandaag heb ik een zoek functie toegevoegd met 2 filter knoppen om op alfabetische volgorde (en omgekeerd) te kunnen filteren. Dit was nieuw voor mij en heb ik op de volgende manier gedaan: 
+
+Deze functie kijkt of de waarde van een input veld overeenkomt met een naam uit de pokemonArray
+
+```
+function searchPokemon(input) {
+    input = input.toLowerCase();
+
+    return pokemonNames.filter(pokemon =>
+        pokemon.name.toLowerCase().includes(input)
+    );
+}
+```
+
+Haal de waarde uit het inputveld op en stuur deze mee met de searchPokemon functie. Als de waarde gevuld is, laat dan de overeenkomende pokemons zien.
+inputField.addEventListener('input', () => {
+    inputQuery = inputField.value;
+    pokemonSearchResult = searchPokemon(inputQuery);
+
+    if(pokemonSearchResult) {
+        getAllPokemonStats(pokemonSearchResult);
+    } else {
+        getAllPokemonStats(pokemonNames);
+    }
+});
+```
