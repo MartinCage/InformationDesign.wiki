@@ -59,7 +59,7 @@ Ik heb vandaag de oefeningen gevolgd die bij dinsdag stonden aangegeven om met D
 
 ## Woensdag 08-11-2023 - Scales D3
 Vandaag heb ik geoefend met het maken van Scales. Ik heb hiervoor oefeningen gedaan die stonden aangegeven voor de dinsdag. Het resultaat is hieronder te zien: 
-![image](https://github.com/MartinCage/InformationDesign/assets/118127943/79d1620d-e1d0-46ca-867d-507e226f2b02)
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/79f3eab4-37da-4ab5-b18a-0b2752ba93db)
 
 ```
     const dataset = [[34,78],[109,280],[310,120],[79,411],[420,220],[233,145],[333,96],[222,333],[78,320],[21,123]];
