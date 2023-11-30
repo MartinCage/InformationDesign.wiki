@@ -23,7 +23,7 @@ Ook ben ik begonnen met het maken van mijn webapplicatie. Ik heb mijn allereerst
     });
 ```
 
-Vervolgends heb ik voor ieder product in mijn dataset een kaartje gegenereerd, dit ziet er zo uit:
+Vervolgens heb ik voor ieder product in mijn dataset een kaartje gegenereerd, dit ziet er zo uit:
 
 ## Woensdag 15-11-2023 - Gastcollege Rijkswaterstaat
 Deze les was een gastcollege van Rijkswaterstaat. Er kwamen 3 mensen die samenwerken in een team bij ons langs om te vertellen over wat zij doen. De mensen van rijkswatersstaat ontwerpen en maken data visualisaties. Het leuke hieraan is dat ze dit vaak ook met D3 maken. Ze lieten zien hoe een opdracht tot stand komt, het proces naar het eindresultaat en tegen welke problemen ze aanlopen. Als voorbeeld dat ze in hun presentatie gebruikte was een animatievideo over stormvloed.
