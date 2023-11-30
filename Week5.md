@@ -8,6 +8,8 @@ In principe behoud ik voor een deel hetzelfde idee. Ik wil met de [PokemonAPI](h
 ### Voortgang project
 Vandaag heb voor elke pokemon de data opgehaald en deze in een kaartje weergegeven. Mijn code kon ik bijna overnemen uit het deel van mijn Starbucks bestanden. Het resultaat is hieronder te zien:
 
+![image](https://github.com/MartinCage/InformationDesign/assets/118127943/93de156c-347c-498c-a283-e910510c2686)
+
 ## Woensdag 22-11-2023 - Werkcollege
 Deze les heb ik vooral gebruik om te werken aan mijn applicatie. Vandaag heb mij verdiept in het maken van Svelte Stores. Op deze manier kan ik data doorsturen naar andere bestanden. Dit had ik ik nodig omdat ik meerdere API calls ga maken en deze in een apart bestand wil zetten. Hierdoor behoud ik de structuur in mijn applicatie door API calls bij elkaar te houden.
 
