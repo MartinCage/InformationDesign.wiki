@@ -5,8 +5,28 @@ Deze les ging vooral over GEO data. Echter maak ik niet echt gebruik van GEO dat
 ### Het idee uitgelegd
 In principe behoud ik voor een deel hetzelfde idee. Ik wil met de [PokemonAPI](https://pokeapi.co/) pokemons in kaartjes weergegeven. Hiernaast wil ik een zoekfunctie en sorteer functie maken om de datavisualisatie interactief te maken. Als er op een pokemon wordt gedrukt kan men statistieken van de specifieke pokemon bekijken d.m.v. een grafiekje. Ook zal er een legenda zijn om eventuele onduidelijke informatie te verduidelijken. 
 
+### Voortgang project
+Vandaag heb voor elke pokemon de data opgehaald en deze in een kaartje weergegeven. Mijn code kon ik bijna overnemen uit het deel van mijn Starbucks bestanden. Het resultaat is hieronder te zien:
+
 ## Woensdag 22-11-2023 - Werkcollege
-Deze les heb ik vooral gebruik om te werken aan mijn applicatie. Vandaag heb ik het volgende gemaakt:
+Deze les heb ik vooral gebruik om te werken aan mijn applicatie. Vandaag heb mij verdiept in het maken van Svelte Stores. Op deze manier kan ik data doorsturen naar andere bestanden. Dit had ik ik nodig omdat ik meerdere API calls ga maken en deze in een apart bestand wil zetten. Hierdoor behoud ik de structuur in mijn applicatie door API calls bij elkaar te houden.
+
+Een store maken in vrij gemakkelijk. Het volgende komt hierbij kijken:
+
+#### Stap 1: Maak een bestand genaamd store.js
+
+In dit bestand maak je een writeable store. Het is een container waar je data in kunt stoppen. Writeable wil zeggen: je kan de data lezen maar ook aanpassen
+```
+export const dataStore = writable([]);
+```
+#### Stap 2: In een svelte component importeer je de store vul je deze met .set
+```
+Array.set(dataStore);
+```
+#### Stap 3: Subscribe op de store. Subscribe zorgt ervoor dat als de waarde in de store wijzigt, ook de waardes in de subscribe veranderen.
+```
+store.subscribe(){}
+```
 
 ## Vrijdag 24-11-2023 - Deployment & Gastcollege Daniël Staal
 Deze les ging vooral over het online zetten van de webapplicatie, oftewel: Deployment
