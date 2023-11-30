@@ -11,8 +11,6 @@ Het maken van Scales
 ## Vrijdag 10-11-2023 - Interactieve D3
 Deze les was een gastcollege van Robert Spier. Hij heeft ons een aantal voorbeelden laten zien wat je kunt doen om je grafiek interactiever te maken. Het eerste onderwerp dat hij heeft behandeld zijn de parameters bij functies in D3.
 
-...
-
 Vervolgens heeft hij laten zien wat je kunt doen met events. Er zijn meerdere events om je grafiek interactiever te maken, zoals:
 - MouseOver: Hover met je muis op een element
 - MouseOut: Hover met je muis van een element af
